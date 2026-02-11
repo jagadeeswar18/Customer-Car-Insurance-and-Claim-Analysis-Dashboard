@@ -1,4 +1,4 @@
- Customer Risk & Claim Analysis Dashboard
+ Customer car insurance & Claim Analysis Dashboard
 
 Tools Used:
 - Power BI
